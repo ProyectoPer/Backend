@@ -1,0 +1,49 @@
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+
+# Docker
+Dockerfile*
+docker-compose*
+.docker/
+
+# Documentación
+*.md
+docs/
+
+# Tests (opcional, comentar si quieres incluirlos)
+# src/tests/
+
+# Variables de entorno locales
+.env.local
+.env.development

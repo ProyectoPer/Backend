@@ -1,0 +1,43 @@
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Variables de entorno
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+
+# Modelos (comentar si quieres versionarlos)
+# *.h5
+# *.pkl
+
+# Docker
+.docker/
+
+# Sistema
+.DS_Store
+Thumbs.db
